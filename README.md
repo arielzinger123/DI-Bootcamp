@@ -6,8 +6,8 @@ This is a learning log, not a showcase. The finished projects live in their own 
 
 | Project | What it shows |
 |---|---|
-| [biz2code](https://github.com/arielzin33-creator/biz2code-v3) | Capstone — a stage-gate workflow from idea to MRD, PRD and business plan |
-| [CirqHub](https://github.com/arielzin33-creator/cirqhub) | Hackathon — four-day team delivery with risk controls built into the spec |
-| [TrueTap](https://github.com/arielzin33-creator/truetap) | Product definition and scoping for a Chrome extension |
+| [biz2code](https://github.com/arielzinger123/biz2code-v3) | Capstone — a stage-gate workflow from idea to MRD, PRD and business plan |
+| [CirqHub](https://github.com/arielzinger123/cirqhub) | Hackathon — four-day team delivery with risk controls built into the spec |
+| [TrueTap](https://github.com/arielzinger123/truetap) | Product definition and scoping for a Chrome extension |
 
-**Portfolio:** [arielzin33-creator.github.io](https://arielzin33-creator.github.io)
+**Portfolio:** [arielzinger123.github.io](https://arielzinger123.github.io)

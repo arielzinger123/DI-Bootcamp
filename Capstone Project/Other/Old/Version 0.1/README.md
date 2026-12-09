@@ -29,5 +29,5 @@ deferred-layers spec `.docx`).
 
 ## `GitHub_Profile_README/`
 
-A side task: the profile `README.md` for arielzin33-creator's GitHub, featuring
+A side task: the profile `README.md` for arielzinger123's GitHub, featuring
 biz2code as the pinned project.

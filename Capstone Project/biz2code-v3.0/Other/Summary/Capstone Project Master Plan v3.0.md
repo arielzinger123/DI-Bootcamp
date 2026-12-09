@@ -3,7 +3,7 @@
 biz2code — a linear gatekeeper for business-validated development.
 
 Status: built and verified. Date: 2026-08-24. Supersedes v2.0 and the v1.0 documents in `Old/`.
-Repository: https://github.com/arielzin33-creator/biz2code (private)
+Repository: https://github.com/arielzinger123/biz2code (private)
 
 ## 1. What this document is
 

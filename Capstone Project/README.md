@@ -78,7 +78,7 @@ distinct from `biz2code/README.md`, which is the project's own repo README.
 
 | File | What it is |
 |---|---|
-| `README.md` | The profile content — copy into a repo named exactly `arielzin33-creator` |
+| `README.md` | The profile content — copy into a repo named exactly `arielzinger123` |
 | `SETUP.md` | How to publish it, and what was deliberately left out and why |
 
 **Before publishing:** `SETUP.md` flags that the featured-project blurb describes

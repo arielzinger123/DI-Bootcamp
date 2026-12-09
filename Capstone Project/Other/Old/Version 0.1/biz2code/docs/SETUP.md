@@ -7,13 +7,13 @@ profile page, above your repositories.
 
 ## How to publish it
 
-1. Create a new repository named **exactly** `arielzin33-creator` — the repo name must
+1. Create a new repository named **exactly** `arielzinger123` — the repo name must
    match your username character for character, or GitHub will not treat it as a profile
    README.
 2. Set visibility to **Public**. A private repo will not render.
 3. Tick **Add a README file**.
 4. Replace its contents with `README.md` from this folder.
-5. Commit. Visit `https://github.com/arielzin33-creator` to confirm it renders.
+5. Commit. Visit `https://github.com/arielzinger123` to confirm it renders.
 
 ## What I deliberately left out
 
